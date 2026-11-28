@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050a14">
+  <title>CYVEX | Secure Access</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="rain" aria-hidden="true"></canvas>
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="CYVEX home">CY<span>VEX</span><small>SECURITY SYSTEMS</small></a>
+    <div class="system-status"><span class="status-dot"></span> SYSTEM ONLINE</div>
+  </header>
+
+  <main class="layout">
+    <section class="intro">
+      <div class="orbital" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="core"><span>CVX</span><i></i></div>
+        <div class="orbit-label label-top">ENCRYPTION // ACTIVE</div>
+        <div class="orbit-label label-bottom">SECURE NETWORK</div>
+      </div>
+      <p class="eyebrow">NEXT-GEN DIGITAL DEFENSE</p>
+      <h1>YOUR WORLD.<br><span>YOUR CONTROL.</span></h1>
+      <p class="intro-copy">A smarter way to protect your digital space. Secure access starts here.</p>
+      <div class="feature-row"><span>01 / PRIVATE</span><span>02 / PROTECTED</span><span>03 / CONNECTED</span></div>
+    </section>
+
+    <section class="login-panel" aria-labelledby="login-title">
+      <div class="panel-top"><span class="panel-mark">///</span><span>AUTHORIZED PERSONNEL ONLY</span></div>
+      <h2 id="login-title">ACCESS PORTAL</h2>
+      <p class="panel-subtitle">Enter your credentials to continue.</p>
+
+      <form id="login-form" novalidate>
+        <div class="field" id="email-field">
+          <label for="email">EMAIL ADDRESS</label>
+          <div class="input-wrap"><span class="input-icon" aria-hidden="true">✉</span><input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="username" required></div>
+          <p class="error" id="email-error" aria-live="polite"></p>
+        </div>
+
+        <div class="field" id="password-field">
+          <label for="password">PASSWORD</label>
+          <div class="input-wrap"><span class="input-icon" aria-hidden="true">⌑</span><input id="password" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" required><button class="show-password" type="button" id="toggle-password" aria-label="Show password">SHOW</button></div>
+          <div class="strength-track" aria-hidden="true"><span id="strength-bar"></span></div>
+          <p class="error" id="password-error" aria-live="polite"></p>
+        </div>
+
+        <div class="form-options">
+          <label class="remember"><input type="checkbox" id="remember"> <span>Remember me</span></label>
+          <a href="#forgot" id="forgot-link">Forgot password?</a>
+        </div>
+
+        <button class="submit-btn" type="submit" id="submit-btn"><span>AUTHENTICATE</span><b>↗</b></button>
+      </form>
+
+      <div class="divider"><span>SECURE CONNECTION</span></div>
+      <p class="panel-footer">New to CYVEX? <a href="#request" id="request-link">Request access</a></p>
+      <div class="demo-note"><span>ⓘ</span> Demo interface only — no credentials are transmitted.</div>
+      <p class="toast" id="toast" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="footer"><span>© 2026 CYVEX SECURITY</span><span>DESIGNED FOR A SAFER DIGITAL WORLD</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
